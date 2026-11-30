@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Livro azul aberto do ícone adaptável. O livro fica dentro da área segura
+     (círculo de 66dp no centro dos 108dp), para não ser cortado pela máscara do celular. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <group
+        android:pivotX="512"
+        android:pivotY="524"
+        android:scaleX="0.78"
+        android:scaleY="0.78"
+        android:translateY="-12">
+        <!-- Capa (azul-marinho do app, Cores.marinho) -->
+        <path
+            android:fillColor="#1B2D4A"
+            android:pathData="M512 400 C430 350 300 340 196 366 L196 724 C300 698 430 706 512 756 Z" />
+        <path
+            android:fillColor="#1B2D4A"
+            android:pathData="M512 400 C594 350 724 340 828 366 L828 724 C724 698 594 706 512 756 Z" />
+        <!-- Páginas -->
+        <path
+            android:fillColor="#2F6FBF"
+            android:pathData="M498 350 C428 300 320 292 222 318 L222 690 C320 664 428 672 498 722 Z" />
+        <path
+            android:fillColor="#2F6FBF"
+            android:pathData="M526 350 C596 300 704 292 802 318 L802 690 C704 664 596 672 526 722 Z" />
+        <!-- Linhas de texto -->
+        <path
+            android:pathData="M280 410 C340 394 400 398 450 420 M280 490 C340 474 400 478 450 500 M280 570 C340 554 400 558 450 580 M744 410 C684 394 624 398 574 420 M744 490 C684 474 624 478 574 500 M744 570 C684 554 624 558 574 580"
+            android:strokeAlpha="0.7"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeWidth="22" />
+    </group>
+</vector>
